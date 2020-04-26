@@ -1,5 +1,5 @@
 
-                                          # Design Structure 
+# Design Structure 
 ***
 
 The entire site is structured in the form of a blog. 
