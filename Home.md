@@ -1,1 +1,3 @@
-Welcome to the INFO3602_G1 wiki!
+# Welcome to the INFO3602_G1 RecipeBook wiki!
+
+More to come soon....
